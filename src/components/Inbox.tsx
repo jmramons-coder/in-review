@@ -17,7 +17,7 @@ export function InboxList({
   const groups = ["Today", "Yesterday"] as const;
 
   return (
-    <div className="col col-inbox">
+    <div className={`col col-inbox${selectedId ? "" : " is-wide"}`}>
       <div className="col-head">
         <div className="col-title">Inbox</div>
       </div>

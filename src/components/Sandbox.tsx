@@ -58,10 +58,10 @@ function InboxPage({ unread }: { unread: number }) {
         }}
       />
       {issue ? (
-        <>
+        <div className="issue-pane">
           <IssueView issue={issue} />
           <Properties issue={issue} />
-        </>
+        </div>
       ) : (
         <div className="empty-col" />
       )}
@@ -110,8 +110,10 @@ function IssuePage({ unread }: { unread: number }) {
   return (
     <>
       <Sidebar active="inbox" unread={unread} />
-      <IssueView issue={issue} backTo="/app/inbox" />
-      <Properties issue={issue} />
+      <div className="issue-pane">
+        <IssueView issue={issue} backTo="/app/issues" />
+        <Properties issue={issue} />
+      </div>
     </>
   );
 }

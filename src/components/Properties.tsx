@@ -46,7 +46,7 @@ export function Properties({
         </div>
 
         <div
-          className={`assignee-block${highlight === "assignee" ? " is-play-target" : ""}`}
+          className={`delegate${highlight === "assignee" ? " is-play-target" : ""}`}
           data-play="assignee"
         >
           <div className="prop">
@@ -57,8 +57,7 @@ export function Properties({
             </div>
           </div>
           {agent ? (
-            <div className="prop agent-row" data-play="agent">
-              <span className="l-join" />
+            <div className="delegate-agent" data-play="agent">
               <div className="prop-key">Agent</div>
               <div className="prop-val">
                 <PersonById id={agent.id} />

@@ -164,10 +164,10 @@ export function Play() {
           <Sidebar active="inbox" unread={unread} locked />
           <InboxList selectedId={selectedId} highlight={beat.highlight} />
           {issue ? (
-            <>
+            <div className="issue-pane">
               <IssueView issue={issue} highlight={beat.highlight} locked />
               <Properties issue={issue} highlight={beat.highlight} />
-            </>
+            </div>
           ) : (
             <div className="empty-col" />
           )}
