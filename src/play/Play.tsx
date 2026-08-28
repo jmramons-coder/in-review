@@ -118,10 +118,12 @@ export function Play() {
       setPlaying(false);
       return;
     }
-    let start = performance.now() - elapsedRef.current;
+    let last = performance.now();
     let frame = 0;
     const tick = (now: number) => {
-      const next = now - start;
+      const delta = Math.min(48, Math.max(0, now - last));
+      last = now;
+      const next = elapsedRef.current + delta;
       elapsedRef.current = next;
       setElapsed(next);
       if (next >= beat.duration) {
