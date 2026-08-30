@@ -1,0 +1,56 @@
+:root {
+  --bg-0: #08090a;
+  --bg-1: #0f1011;
+  --bg-2: #141516;
+  --elevated: #1c1c1f;
+
+  --text-1: #f7f8f8;
+  --text-2: #d0d6e0;
+  --text-3: #8a8f98;
+  --text-4: #62666d;
+
+  --border: #23252a;
+  --border-subtle: rgba(255, 255, 255, 0.04);
+
+  --brand: #5e6ad2;
+  --brand-soft: rgba(94, 106, 210, 0.14);
+  --link: #7070ff;
+
+  --in-review: #8b84d6;
+  --in-progress: #f2c94c;
+  --done: #4cb782;
+  --todo: #8a8f98;
+  --canceled: #62666d;
+
+  --urgent: #eb5757;
+  --high: #f2994a;
+  --medium: #f2c94c;
+  --low: #8a8f98;
+
+  --bug: #eb5757;
+  --added: #4cb782;
+  --removed: #eb5757;
+
+  --hover: rgba(255, 255, 255, 0.035);
+  --active: rgba(255, 255, 255, 0.055);
+  --selected: rgba(94, 106, 210, 0.1);
+
+  --font: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+
+  --label-size: 13px;
+  --label-weight: 510;
+  --body-size: 13px;
+  --title-size: 16px;
+
+  --radius: 5px;
+  --radius-sm: 4px;
+
+  --sidebar: 220px;
+  --inbox: 360px;
+  --props: 248px;
+  --play-bar: 48px;
+
+  --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --motion: 150ms;
+}
